@@ -1,0 +1,168 @@
+/* General */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: #f9f9f9;
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  background: #0077b6;
+  color: white;
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 90%;
+  margin: auto;
+}
+
+.logo {
+  font-weight: bold;
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-links li a:hover {
+  text-decoration: underline;
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background: #e0f7fa;
+  padding: 60px 20px;
+  flex-wrap: wrap;
+}
+
+.hero-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.hero-text h1 {
+  font-size: 32px;
+  margin-bottom: 15px;
+  color: #0077b6;
+}
+
+.hero-animation {
+  flex: 1;
+  min-width: 300px;
+  max-width: 400px;
+}
+
+/* Features */
+.features {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  padding: 50px 20px;
+  background: #fff;
+}
+
+.feature-box {
+  background: #f1f1f1;
+  padding: 20px;
+  margin: 10px;
+  text-align: center;
+  border-radius: 8px;
+  width: 250px;
+  transition: transform 0.3s;
+}
+
+.feature-box:hover {
+  transform: scale(1.05);
+}
+
+.feature-box h5 {
+  color: #0077b6;
+  margin-bottom: 10px;
+}
+
+.btn {
+  background: #0077b6;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+  margin-top: 10px;
+}
+
+.btn:hover {
+  background: #023e8a;
+}
+
+/* Sections */
+#about, #firstaid, #diagnosis {
+  padding: 60px 20px;
+}
+
+.section-title {
+  font-size: 28px;
+  color: #0077b6;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Diagnosis Section */
+.symptom-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.symptom-box input {
+  padding: 10px;
+  width: 300px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+#resultBox {
+  margin-top: 20px;
+  font-weight: bold;
+  color: #444;
+}
+
+/* Emergency */
+.emergency {
+  background: #ffdddd;
+  padding: 20px;
+  text-align: center;
+  font-weight: bold;
+  color: red;
+}
+
+/* Footer */
+footer {
+  background: #0077b6;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Medicare Health Assistant</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="container">
+      <a class="logo" href="#">🩺 Medicare Health Assistant</a>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#diagnosis">Diagnosis</a></li>
+        <li><a href="#firstaid">First Aid</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <h1>AI Powered Symptom Analysis</h1>
+      <p>Stay Safe. Stay Healthy. Your health companion is here for you.</p>
+    </div>
+    <div class="hero-animation">
+      <lottie-player src="https://assets4.lottiefiles.com/packages/lf20_tutvdkg0.json"
+        background="transparent" speed="1"
+        style="width: 100%; height: 100%;" loop autoplay>
+      </lottie-player>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features">
+    <div class="feature-box">
+      <h5>AI Analysis</h5>
+      <p>Advanced AI processes your symptoms instantly.</p>
+      <button class="btn" onclick="showPrompt()">Try Now</button>
+    </div>
+    <div class="feature-box">
+      <h5>Instant Result</h5>
+      <p>Get instant diagnosis and health guidance.</p>
+    </div>
+    <div class="feature-box">
+      <h5>Step-by-step First Aid</h5>
+      <p>Follow clear and quick first aid instructions.</p>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2 class="section-title">About Us</h2>
+    <p style="max-width:600px; margin:auto; text-align:center;">
+      Medicare Health Assistant is an AI-powered platform that helps you analyze symptoms and provides
+      step-by-step first aid guidance instantly. Our mission is to make healthcare accessible and easy for everyone.
+    </p>
+  </section>
+
+  <!-- DIAGNOSIS -->
+  <section id="diagnosis">
+    <h2 class="section-title">Diagnosis</h2>
+    <div class="symptom-box">
+      <input type="text" id="userInput" placeholder="Enter your symptoms...">
+      <button class="btn" onclick="analyzeSymptoms()">Diagnose</button>
+    </div>
+    <div id="resultBox"></div>
+  </section>
+
+  <!-- FIRST AID -->
+  <section id="firstaid">
+    <h2 class="section-title">First Aid Instructions</h2>
+    <div id="firstAidBox" style="max-width:600px; margin:auto; text-align:left;">
+      <p>Click "Try Now" or enter a symptom in the Diagnosis section to see instructions here.</p>
+    </div>
+  </section>
+
+  <!-- EMERGENCY -->
+  <section class="emergency">
+    <h4>🚑 Emergency Number: Call 108 immediately in case of serious conditions</h4>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 Medicare Health Assistant | AI Symptom & First Aid Assistant</p>
+  </footer>
+
+  <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
